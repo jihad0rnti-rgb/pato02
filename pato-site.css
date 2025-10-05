@@ -1,0 +1,119 @@
+
+:root {
+    --title-color: white;
+    --title-color-hover: red;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.font {
+    font-family: "Courgette", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+}
+
+.navbar {
+    padding: 15px 10%;
+    background: none !important;
+    border-top: 5px solid var(--title-color-hover);
+}
+
+.navbar > .container-fluid > a {
+    width: 10%;
+}
+
+.navbar .container-fluid > .navbar-collapse ul:nth-child(1) {
+    width: 90%;
+    justify-content: space-evenly;
+}
+
+.navbar .nav-link {
+    color: var(--title-color) !important;
+}
+.navbar .nav-link:hover {
+    color: var(--title-color-hover) !important;
+}
+.navbar .active {
+    font-weight: bold;
+}
+.navbar .active:hover {
+    color: var(--title-color) !important;
+}
+.pos{
+    position: absolute;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%,-50%);
+}
+.pos h5{
+    font-size: 50px;
+}
+.pos p{
+    font-size: 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.click{
+    right: 50%;
+    top: 50%;
+    transform: translate(50%,-50%);
+}
+
+/* -------------------------------- */
+
+#carouselExampleCaptions {
+    height: 100vh !important;
+    overflow: hidden;
+}
+body {
+      font-family: "Montserrat", sans-serif;
+    }
+
+    .land {
+      background-image: url("./images/slide1-01.jpg");
+      background-size: cover;
+      height: 100vh;
+      position: relative;
+    }
+
+    .land .text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+    }
+
+    .land h2 {
+      font-size: 80px;
+      text-transform: uppercase;
+    }
+
+    .font {
+      font-family: "Courgette", cursive;
+    }
+
+    .intro img,
+    .gellary img,
+    .booking img,
+    .f_gallery img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .footer {
+      background-color: #1a1717;
+      color: #999;
+      padding: 30px;
+    }
+
+    .footer h5 {
+      color: white;
+    }
